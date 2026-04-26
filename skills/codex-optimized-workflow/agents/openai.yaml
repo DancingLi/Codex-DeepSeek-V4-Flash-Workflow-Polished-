@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Optimized Workflow"
+  short_description: "Route complex work to Codex, repetitive code to DeepSeek, and research to Grok."
+  default_prompt: "Use $codex-optimized-workflow to classify this task, delegate only the repetitive slices, and keep final review inside Codex."
